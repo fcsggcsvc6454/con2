@@ -11,9 +11,7 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import Message
 
-# Muhit o'zgaruvchilari
-BOT_TOKEN = os.getenv("8711832651:AAEfOIUK3-BxVECxuh7yIZJzViKhk1SGOQY")
-ADMIN_ID = int(os.getenv(6962379793))
+
 
 # Railway uchun doimiy xotira (Volume)
 DATA_DIR = "/app/data"
